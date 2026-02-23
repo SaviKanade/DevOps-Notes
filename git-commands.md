@@ -81,3 +81,42 @@ git fetch - It downloads changes from the remote repository but does NOT merge t
 
 
 **************************************************************************************************************************************************
+Advanced git commands :
+
+Rebase - Rebase reapplies commits from one branch onto another branch, rewriting history to create a linear commit structure.
+	        $ git rebase branch_name
+
+Merge - Merge combines changes from one branch into another by creating a new commit that joins both histories.
+	        $ git merge branch_name
+
+Stash - Stash temporarily saves uncommitted changes (staged + unstaged) so you can work on something else without committing.
+	        $ git stash
+
+stash pop -Stash pop restores the most recently stashed changes and removes them from the stash list.
+	        $ git stash pop
+
+Squash - Squash combines multiple commits into a single commit.
+	        $ git rebase -i HEAD~3
+	            Then change:
+	            pick
+	            to:
+	            squash
+
+Cherry-pick - Cherry-pick applies a specific commit from one branch onto another branch.
+	        $ git cherry-pick commit-id
+
+Reset - Reset moves the branch pointer (HEAD) to a previous commit, optionally modifying the staging area and working directory.
+		Types -
+				--soft → keeps staged changes
+						$ git reset --soft commit-id
+				--mixed → keeps unstaged changes
+						$ git reset —mixed commit-id
+				--hard → deletes changes
+						$ git reset —hard commit-id
+
+
+Revert - Revert creates a new commit that undoes the changes of a previous commit without rewriting history.
+	        $ git revert commit-id
+
+
+**************************************************************************************************************************************************
