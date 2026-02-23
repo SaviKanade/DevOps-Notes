@@ -120,3 +120,23 @@ Revert - Revert creates a new commit that undoes the changes of a previous commi
 
 
 **************************************************************************************************************************************************
+GitHub commands :
+
+gh api - Makes raw GitHub REST API calls directly from terminal.
+            $ gh api repos/username/repo_name
+
+gh gist - Create and manage GitHub Gists.
+            $ gh gist create script.sh
+
+gh release - Create and manage GitHub releases.
+            $ gh release create v1.0.0 --notes "Initial release"
+
+gh alias - Create custom shortcuts.
+            $ gh alias set prs "pr list --state open"
+            $ gh prs
+
+search repo - Search GitHub repositories from terminal.
+            $ gh search repos repo_name
+
+
+**************************************************************************************************************************************************
